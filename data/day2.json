@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-12（第2版）",
   "notice": "午後の観光は当日判断。予約済み列車と太宰府参拝が軸。年末情報は最終照合前。",
   "items": [
     {
@@ -12,7 +12,17 @@
       ],
       "place": "早岐駅",
       "note": null,
-      "short": "朝"
+      "short": "朝",
+      "links": [
+        {
+          "label": "JR九州",
+          "url": "https://www.jrkyushu.co.jp/"
+        }
+      ],
+      "maps": [
+        "早岐駅",
+        "JR二日市駅"
+      ]
     },
     {
       "id": "dazaifu",
@@ -24,7 +34,23 @@
       ],
       "place": "太宰府天満宮",
       "note": "西鉄年末ダイヤは未確認。",
-      "short": "太宰府"
+      "short": "太宰府",
+      "links": [
+        {
+          "label": "太宰府天満宮",
+          "url": "https://www.dazaifutenmangu.or.jp/"
+        },
+        {
+          "label": "西鉄電車",
+          "url": "https://www.nishitetsu.jp/train/"
+        }
+      ],
+      "maps": [
+        "西鉄二日市駅",
+        "太宰府駅",
+        "太宰府天満宮"
+      ],
+      "memo": "菅原道真を祀る学問の神様。参拝後は参道で梅ヶ枝餅や明太子グルメを楽しむ。"
     },
     {
       "id": "spots",
@@ -36,7 +62,18 @@
       "place": null,
       "note": "各施設の12月30日の公開状況・徒歩時間は未確認。",
       "short": "観光",
-      "spots": true
+      "spots": true,
+      "links": [
+        {
+          "label": "福岡市公式 博多旧市街まち歩き",
+          "url": "https://yokanavi.com/features/215821"
+        },
+        {
+          "label": "福岡市地下鉄 観光コース",
+          "url": "https://subway.city.fukuoka.lg.jp/odekake/course/details/?id=9"
+        }
+      ],
+      "memo": "太宰府→西鉄二日市→福岡（天神）方面、必要に応じ地下鉄で博多へ。接続は当日確認。体験重視なら東長寺、伝説なら龍宮寺、博多らしさなら櫛田神社。疲れたら駅周辺で休憩し観光を省略してよい。"
     },
     {
       "id": "ramen",
@@ -48,7 +85,12 @@
       ],
       "place": "博多一双 博多駅東本店",
       "note": null,
-      "short": "夕食"
+      "short": "夕食",
+      "maps": [
+        "博多一双 博多駅東本店",
+        "博多駅"
+      ],
+      "memo": "行列が長い場合は博多駅周辺で別の豚骨店を探す。きくらげ・高菜・紅しょうがの有無は注文前に確認。候補例：博多一幸舎 総本店、博多らーめん Shin-Shin 博多デイトス店（年末営業・トッピング未確認）。"
     },
     {
       "id": "return",
@@ -61,7 +103,23 @@
       ],
       "place": "博多駅",
       "note": "19:30発は固定。",
-      "short": "帰阪"
+      "short": "帰阪",
+      "links": [
+        {
+          "label": "JR西日本 運行情報",
+          "url": "https://trafficinfo.westjr.co.jp/"
+        },
+        {
+          "label": "JR博多シティ",
+          "url": "https://www.jrhakatacity.com/"
+        }
+      ],
+      "maps": [
+        "博多駅 新幹線口",
+        "新大阪駅",
+        "千里中央駅"
+      ],
+      "memo": "博多駅では新幹線改札へ。新大阪から地下鉄・北大阪急行で千里中央方面へ戻る。"
     }
   ]
 }
