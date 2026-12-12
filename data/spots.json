@@ -45,7 +45,23 @@
         "url": "https://yokanavi.com/features/215821"
       }
     ],
-    "walk": true
+    "walk": true,
+    "learning": [
+      {
+        "title": "博多の食文化と祭り",
+        "sub": "中学社会・家庭科｜地域文化",
+        "lines": [
+          "承天寺には宋から麺類の製法などが伝来したという伝承がある。櫛田神社の山笠や川端通商店街は地域の文化を知る手がかり。",
+          "観察：大阪のだんじりと博多の山笠を、形・担ぎ方・地域との関係から比べる。伝承と史料で確認された事実は区別する。"
+        ],
+        "links": [
+          {
+            "label": "福岡市：博多旧市街",
+            "url": "https://yokanavi.com/hakataoldtown/"
+          }
+        ]
+      }
+    ]
   },
   {
     "title": "04 博多千年門",
@@ -77,7 +93,27 @@
         "url": "https://yokanavi.com/features/215821"
       }
     ],
-    "walk": true
+    "walk": true,
+    "learning": [
+      {
+        "title": "博多は中世の国際都市",
+        "sub": "中学歴史・高校世界史｜日宋貿易・禅宗",
+        "lines": [
+          "博多は海を通じた交易の拠点だった。鎌倉時代には禅宗の寺院が発展し、中国から文化や技術が伝わった。承天寺と宋人商人の謝国明はその交流を考える手がかり。",
+          "観察：寺院が集中する旧市街を歩き、貿易で物だけでなく思想や食文化も移動したことを考える。"
+        ],
+        "links": [
+          {
+            "label": "福岡市：博多港の歴史",
+            "url": "https://www.city.fukuoka.lg.jp/kowan/somu/hakata-port/port-history.html"
+          },
+          {
+            "label": "福岡市：博多旧市街",
+            "url": "https://yokanavi.com/hakataoldtown/"
+          }
+        ]
+      }
+    ]
   },
   {
     "title": "06 聖福寺",
@@ -93,7 +129,27 @@
         "url": "https://yokanavi.com/features/215821"
       }
     ],
-    "walk": true
+    "walk": true,
+    "learning": [
+      {
+        "title": "博多は中世の国際都市",
+        "sub": "中学歴史・高校世界史｜日宋貿易・禅宗",
+        "lines": [
+          "博多は海を通じた交易の拠点だった。鎌倉時代には禅宗の寺院が発展し、中国から文化や技術が伝わった。承天寺と宋人商人の謝国明はその交流を考える手がかり。",
+          "観察：寺院が集中する旧市街を歩き、貿易で物だけでなく思想や食文化も移動したことを考える。"
+        ],
+        "links": [
+          {
+            "label": "福岡市：博多港の歴史",
+            "url": "https://www.city.fukuoka.lg.jp/kowan/somu/hakata-port/port-history.html"
+          },
+          {
+            "label": "福岡市：博多旧市街",
+            "url": "https://yokanavi.com/hakataoldtown/"
+          }
+        ]
+      }
+    ]
   },
   {
     "title": "07 若八幡宮",
@@ -157,7 +213,27 @@
         "url": "https://yokanavi.com/features/215821"
       }
     ],
-    "walk": true
+    "walk": true,
+    "learning": [
+      {
+        "title": "博多は中世の国際都市",
+        "sub": "中学歴史・高校世界史｜日宋貿易・禅宗",
+        "lines": [
+          "博多は海を通じた交易の拠点だった。鎌倉時代には禅宗の寺院が発展し、中国から文化や技術が伝わった。承天寺と宋人商人の謝国明はその交流を考える手がかり。",
+          "観察：寺院が集中する旧市街を歩き、貿易で物だけでなく思想や食文化も移動したことを考える。"
+        ],
+        "links": [
+          {
+            "label": "福岡市：博多港の歴史",
+            "url": "https://www.city.fukuoka.lg.jp/kowan/somu/hakata-port/port-history.html"
+          },
+          {
+            "label": "福岡市：博多旧市街",
+            "url": "https://yokanavi.com/hakataoldtown/"
+          }
+        ]
+      }
+    ]
   },
   {
     "title": "11 川端通商店街",
@@ -173,7 +249,23 @@
         "url": "https://yokanavi.com/features/215821"
       }
     ],
-    "walk": true
+    "walk": true,
+    "learning": [
+      {
+        "title": "博多の食文化と祭り",
+        "sub": "中学社会・家庭科｜地域文化",
+        "lines": [
+          "承天寺には宋から麺類の製法などが伝来したという伝承がある。櫛田神社の山笠や川端通商店街は地域の文化を知る手がかり。",
+          "観察：大阪のだんじりと博多の山笠を、形・担ぎ方・地域との関係から比べる。伝承と史料で確認された事実は区別する。"
+        ],
+        "links": [
+          {
+            "label": "福岡市：博多旧市街",
+            "url": "https://yokanavi.com/hakataoldtown/"
+          }
+        ]
+      }
+    ]
   },
   {
     "title": "12 住吉神社",
